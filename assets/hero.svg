@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Research, Engineering, AI</title><desc id="desc">An abstract digital workspace connecting science, software, and intelligent systems.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset=".55" stop-color="#111c32"/><stop offset="1" stop-color="#172b42"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#38bdf8" stop-opacity=".22"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#94a3b8" stroke-opacity=".09" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="330" rx="22" fill="url(#bg)"/><rect width="1200" height="330" rx="22" fill="url(#grid)"/>
+<circle cx="930" cy="150" r="240" fill="url(#glow)"/>
+<g fill="none" stroke="url(#line)" stroke-width="2" opacity=".8">
+ <path d="M780 83L900 140L1040 78M900 140L1030 220L1120 160M900 140L810 235L930 280"/>
+ <path d="M780 83L810 235M1040 78L1120 160" stroke-opacity=".35"/>
+ <circle cx="780" cy="83" r="8" fill="#60a5fa"/><circle cx="900" cy="140" r="13" fill="#0f2238" stroke-width="3"/>
+ <circle cx="1040" cy="78" r="7" fill="#5eead4"/><circle cx="1030" cy="220" r="9" fill="#0f2238"/>
+ <circle cx="1120" cy="160" r="6" fill="#60a5fa"/><circle cx="810" cy="235" r="7" fill="#5eead4"/><circle cx="930" cy="280" r="6" fill="#60a5fa"/>
+</g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#f8fafc">
+ <text x="76" y="92" font-size="18" letter-spacing="5" fill="#7dd3fc">PERSONAL WORKBENCH / 2026</text>
+ <text x="72" y="164" font-size="54" font-weight="700" letter-spacing="-1.5">Research × Engineering</text>
+ <text x="76" y="218" font-size="54" font-weight="700" letter-spacing="-1.5" fill="#5eead4">× Artificial Intelligence</text>
+ <text x="78" y="270" font-size="18" fill="#cbd5e1">Turning questions into tools. Turning ideas into systems.</text>
+</g>
+<g font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#93c5fd" opacity=".9">
+ <text x="780" y="53">01 / SCIENCE</text><text x="1012" y="54">02 / SYSTEMS</text><text x="1045" y="253">03 / AGENTS</text>
+</g>
+</svg>
